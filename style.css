@@ -1,0 +1,13 @@
+@font-face{font-family:Year;src:url("fredoka.woff2") format("woff2")}
+@font-face{font-family:Wish;src:url("great-vibes.woff2") format("woff2")}
+body{margin:0;background:#080c24;overflow:hidden}
+canvas{display:block;width:100vw;height:100vh;height:100dvh;touch-action:manipulation}
+button{
+ position:fixed;right: max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));
+ display:grid;place-items:center;color:#ffe4ba;border:0;background:transparent;
+ width:46px;height:46px;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .6s;
+}
+button.live{visibility:visible;opacity:.65}
+button:hover,button:focus-visible{opacity:1}
+svg{width:23px;transition:transform .5s}
+button:hover svg{transform:rotate(-75deg)}
